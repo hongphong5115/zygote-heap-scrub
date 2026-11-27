@@ -1,0 +1,12 @@
+# Build outputs & staged binaries
+build/
+module/bin/
+*.zip
+*.png
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

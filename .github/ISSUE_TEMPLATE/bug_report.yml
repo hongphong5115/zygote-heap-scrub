@@ -1,0 +1,18 @@
+name: Bug Report
+description: Report an issue with zygote_heap_scrub on Android 12+
+labels: ["bug"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device, Android Version & Root Manager
+      placeholder: "e.g. RMX3370, Android 13, APatch 11282"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Diagnostics
+      placeholder: Include `--list-targets`, `--dry-run`, and `/data/adb/zygote_heap_scrub/runtime.log`.
+    validations:
+      required: true

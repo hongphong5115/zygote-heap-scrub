@@ -1,0 +1,6 @@
+id=zygote_heap_scrub
+name=Zygote Heap Scrubber
+version=v1.0.0
+versionCode=100
+author=epcd
+description=Userspace ART heap scrubber removing hidden package startup traces from zygote64/zygote idle memory.
